@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 286" width="1100" height="286">
+<title>Jiannan Zhao — four leaders and six followers</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#7595b9" opacity=".35"/></pattern>
+<linearGradient id="sky"><stop stop-color="#0b1729"/><stop offset="1" stop-color="#12344b"/></linearGradient>
+<linearGradient id="trail"><stop stop-color="#49ddd1" stop-opacity="0"/><stop offset="1" stop-color="#49ddd1" stop-opacity=".65"/></linearGradient>
+</defs>
+<rect width="1100" height="286" rx="19" fill="url(#sky)"/>
+<rect x="490" width="610" height="286" fill="url(#grid)"/>
+<g fill="none">
+<path d="M573 86q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M412 242q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M530 293q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M827 123q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M492.5 164q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M551.5 189.5q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M700 104.5q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M471 267.5q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M619.5 182.5q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M678.5 208q94 -86 234 -47" stroke="url(#trail)" stroke-width="2"/>
+<path d="M807,39L646,195M807,39L764,246M807,39L1061,76M646,195L764,246M646,195L1061,76M764,246L1061,76" stroke="#90fff0" stroke-width="2" opacity=".8"/>
+</g>
+<g transform="translate(807 39)" fill="#ffb66e"><circle r="18" opacity=".16"/><circle r="10" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(646 195)" fill="#ffb66e"><circle r="18" opacity=".16"/><circle r="10" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(764 246)" fill="#ffb66e"><circle r="18" opacity=".16"/><circle r="10" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(1061 76)" fill="#ffb66e"><circle r="18" opacity=".16"/><circle r="10" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(726.5 117)" fill="#68f3df"><circle r="13" opacity=".16"/><circle r="7" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(785.5 142.5)" fill="#68f3df"><circle r="13" opacity=".16"/><circle r="7" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(934 57.5)" fill="#68f3df"><circle r="13" opacity=".16"/><circle r="7" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(705 220.5)" fill="#68f3df"><circle r="13" opacity=".16"/><circle r="7" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(853.5 135.5)" fill="#68f3df"><circle r="13" opacity=".16"/><circle r="7" stroke="#0b2336" stroke-width="3"/></g>
+<g transform="translate(912.5 161)" fill="#68f3df"><circle r="13" opacity=".16"/><circle r="7" stroke="#0b2336" stroke-width="3"/></g>
+<g font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#76ecdc">
+<path stroke="#76ecdc" stroke-width="3" d="M54 65h35"/><text x="103" y="71" letter-spacing="3">MRZHAO2018</text>
+<text x="50" y="161" font-family="DejaVu Sans,sans-serif" font-size="66" letter-spacing="-3" font-weight="700" fill="#f6f8ff">Jiannan Zhao</text>
+<text x="54" y="223" font-size="23" fill="#bfdaed">Robotics / GPU computing</text>
+</g></svg>
